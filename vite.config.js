@@ -7,5 +7,12 @@ export default defineConfig({
   base: '/', // Ensure this is set correctly
   build: {
     assetsInlineLimit: 0, // Disable inlining small assets
+  },
+  server: {
+    host: "0.0.0.0",
+    port: 5173,
+  },
+  preview: {
+    port: 3001,
   }
 })

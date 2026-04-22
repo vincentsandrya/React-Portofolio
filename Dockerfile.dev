@@ -1,0 +1,14 @@
+#membungkus dengan node alipne
+FROM node:20-alpine
+
+#buat dir /app
+WORKDIR /app
+
+#copy dan install semua dependencies
+COPY package*.json ./
+RUN npm install
+
+#copy semua file
+COPY . .
+
+CMD ["npm", "run", "dev"]
