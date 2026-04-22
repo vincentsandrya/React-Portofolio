@@ -5,6 +5,7 @@ import {
   FaBootstrap,
   FaMicrosoft,
   FaFigma,
+  FaPython,
 } from "react-icons/fa";
 import { DiGo } from "react-icons/di";
 import {
@@ -39,7 +40,8 @@ const index = () => {
         level: 80,
         icon: <SiDotnet className="text-purple-600" />,
       },
-      { name: "PHP", level: 80, icon: <FaPhp className="text-indigo-700" /> },
+      { name: "PHP Laravel", level: 80, icon: <FaPhp className="text-indigo-700" /> },
+      { name: "Python", level: 80, icon: <FaPython className="text-indigo-700" /> },
       {
         name: "SQL Server",
         level: 90,

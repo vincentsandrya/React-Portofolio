@@ -58,15 +58,15 @@ const Index = () => {
     },
     {
       type: "certificate",
-      year: "2025-Present",
-      title: "Flutter Development",
+      year: "2025",
+      title: "Flutter - Mobile App Development (Mastered)",
       institution: "SanberCode",
       icon: <FaCertificate className="text-yellow-500" />,
-      skills: ["Flutter"],
+      skills: ["Flutter","GetX"],
       shortDescription:
-        "Currently enrolled in the Flutter course at SanberCode.",
+        "Successfully Mastered the Flutter Mobile App Development course at SanberCode.",
       longDescription:
-        "Currently enrolled in the Flutter course at SanberCode.",
+        "Successfully Mastered the Flutter Mobile App Development course at SanberCode.",
     },
     {
       type: "certificate",
@@ -76,9 +76,9 @@ const Index = () => {
       icon: <FaCertificate className="text-yellow-500" />,
       skills: ["Golang", "Gin", "Gorm", "Midtrans", "Mailtrap"],
       shortDescription:
-        "Successfully completed the Golang Backend Development course at SanberCode.",
+        "Successfully Mastered the Golang Backend Development course at SanberCode.",
       longDescription:
-        "Successfully completed the Golang Backend Development course at SanberCode. Achieved 2nd best final project and recognized as most active participant in the course.",
+        "Successfully Mastered the Golang Backend Development course at SanberCode. Achieved 2nd best final project and recognized as most active participant in the course.",
       achievements: [
         "2nd Best Final Project (POS Restaurant Order Zen)",
         "2nd Best Score",

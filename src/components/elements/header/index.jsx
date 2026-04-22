@@ -10,7 +10,7 @@ const index = () => {
     animate-[slideIn_1s_ease-in-out]"
         height="400"
         loading="lazy"
-        src="/public/assets/images/profil.jpg"
+        src="/assets/images/profil.jpg"
         width="400"
       />
       <div className="max-w-xl flex flex-col justify-center text-left">

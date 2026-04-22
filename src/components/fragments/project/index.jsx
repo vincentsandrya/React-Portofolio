@@ -39,7 +39,7 @@ const index = () => {
     {
       id: 1,
       title: "OrderZen (Point of Sales Restaurant)",
-      image: "/public/assets/images/GoOrderZen.avif",
+      image: "/assets/images/GoOrderZen.avif",
       videoId: "", // YouTube video ID
       techStack: ["Go", "Gorm", "Gin", "Postgree", "Midtrans", "Railway"],
       description:
@@ -48,11 +48,27 @@ const index = () => {
         "OrderZen is a modern, efficient, and lightweight Point of Sale (POS) system built with Golang. Designed for speed, reliability, and ease of use, it helps small and medium businesses manage sales, inventory, and customer transactions seamlessly.",
       githubLink: "https://github.com/vincentsandrya/GO-POSRestaurant-OrderZen",
       liveLink: "https://go-posrestaurant-orderzen-production.up.railway.app/",
+      documentation: "",
     },
     {
       id: 2,
+      title: "Point Of Sales - Order Zen",
+      image: "/assets/images/Flutter-POSOrderZen.png",
+      videoId: "",
+      techStack: ["Flutter", "GetX", "Railway", "Midtrans", "Firebase"],
+      description:
+        "Application Point of Sales Restaurant that using midtrans, and firebase",
+      longDescription:
+        "Application Point of Sales Restaurant that using midtrans, and firebase",
+      githubLink:
+        "https://github.com/vincentsandrya/FLUTTER_POSRestaurant-OrderZen",
+      liveLink: "",
+      documentation: "/assets/images/PPT-Flutter-POS_OrderZen.pptx",
+    },
+    {
+      id: 3,
       title: "Customer Portal (Real Estate)",
-      image: "/public/assets/images/NetCustomerPortal.avif",
+      image: "/assets/images/NetCustomerPortal.avif",
       videoId: "",
       techStack: [".Net", "Metronic", "IIS", "SQL Server", "Midtrans"],
       description:
@@ -61,11 +77,12 @@ const index = () => {
         "A Portal for residences to looking their billing, payment, and request services with payment gateway midtrans.",
       githubLink: "",
       liveLink: "",
+      documentation: "",
     },
     {
-      id: 3,
+      id: 4,
       title: "Web Form of Bank (Leads)",
-      image: "/public/assets/images/ComingSoon.png",
+      image: "/assets/images/ReactGoMicrositeAdmin.jpg",
       videoId: "",
       techStack: [
         "React Js",
@@ -81,11 +98,12 @@ const index = () => {
         "A web form of bank to gather leads and information from customers and convert them into leads",
       githubLink: "",
       liveLink: "",
+      documentation: "",
     },
     {
-      id: 4,
+      id: 5,
       title: "Portofolio",
-      image: "/public/assets/images/ReactPortofolio.png",
+      image: "/assets/images/ReactPortofolio.png",
       videoId: "",
       techStack: ["React Js", "Tailwind CSS", "Netlify"],
       description:
@@ -94,28 +112,43 @@ const index = () => {
         "A website to shown my portofolio project and experiences about me",
       githubLink: "https://github.com/vincentsandrya/React-Portofolio",
       liveLink: "https://vincentsandrya.netlify.app/",
+      documentation: "",
     },
     {
-      id: 5,
+      id: 6,
       title: "CRUD .Net Core",
-      image: "/public/assets/images/NetCoreCRUD.avif",
+      image: "/assets/images/NetCoreCRUD.avif",
       videoId: "",
       techStack: [".NET Core"],
       description: "A Project to shown my experience at .NET Core",
       longDescription: "A Project to shown my experience at .NET Core",
       githubLink: "https://github.com/vincentsandrya/VS2022CORE-CRUD_MVC",
       liveLink: "",
+      documentation: "",
     },
     {
-      id: 6,
-      title: "Flutter Project",
-      image: "/public/assets/images/ComingSoon.png",
+      id: 7,
+      title: "Python - Rest API",
+      image: "/assets/images/Py-RestAPI.png",
       videoId: "",
-      techStack: ["Flutter"],
-      description: "Currently i'm join on flutter bootcamp and will put my final project on this",
-      longDescription: "Currently i'm join on flutter bootcamp and will put my final project on this",
-      githubLink: "",
+      techStack: ["Python", "FastAPI", "SQLAlchemy (ORM)", "PostgreSQL"],
+      description: "A Project to shown my experience at Python",
+      longDescription: "A Project to shown my experience at Python",
+      githubLink: "https://github.com/vincentsandrya/Python-RestAPI",
       liveLink: "",
+      documentation: "",
+    },
+    {
+      id: 8,
+      title: "PHP - Movie Recommendation",
+      image: "/assets/images/PHPMovieRecommendation.avif",
+      videoId: "",
+      techStack: ["Python", "FastAPI", "SQLAlchemy (ORM)", "PostgreSQL"],
+      description: "Using method 'Multiple Attribute Utility Theory' & Open API IMDB, to giving recommendation based on user preferences.",
+      longDescription: "A Project to shown my experience at Python",
+      githubLink: "https://github.com/vincentsandrya/PHP_MovieRecommendation",
+      liveLink: "",
+      documentation: "",
     },
   ];
 
@@ -260,6 +293,17 @@ const index = () => {
                       className="flex items-center px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-500"
                     >
                       <FaExternalLinkAlt className="mr-2" /> Live Demo
+                    </a>
+                  )}
+
+                  {selectedProject.documentation && (
+                    <a
+                      href={selectedProject.documentation}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-500"
+                    >
+                      <FaExternalLinkAlt className="mr-2" /> Documentation
                     </a>
                   )}
                 </div>
